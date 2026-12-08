@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64">
+  <g>
+  <rect width="64" height="64" rx="14" fill="#f5c518"/>
+  <path d="M22 48V16h13a9.5 9.5 0 0 1 0 19H22M33 35l11 13" stroke="#101c1e" stroke-width="6" fill="none" stroke-linejoin="round"/></g>
+  <text x="76" y="43" font-family="Arial, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#f1f5f2">Ravunoza</text>
+  <rect x="190" y="18" width="46" height="30" rx="7" fill="#f5c518"/>
+  <text x="213" y="40" text-anchor="middle" font-family="Arial, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#101c1e">4K</text>
+</svg>

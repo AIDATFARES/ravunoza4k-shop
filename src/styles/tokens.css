@@ -1,0 +1,54 @@
+/* Ravunoza4K design tokens: calm slate-teal night, solid sunflower accent with soft aqua, 6-12px corners */
+:root {
+  --bg: #101c1e;
+  --bg-2: #152427;
+  --bg-3: #1b2d30;
+  --panel: #172a2d;
+  --panel-2: #1e3437;
+  --surface: rgba(23, 42, 45, 0.6);
+  --surface-2: rgba(30, 52, 55, 0.65);
+  --border: rgba(200, 225, 222, 0.12);
+  --border-strong: rgba(200, 225, 222, 0.24);
+
+  --text: #f1f5f2;
+  --text-2: #cbdad7;
+  --muted: #9db3b0;
+
+  --c1: #f5c518;        
+  --c1-deep: #9a6b00;
+  --c2: #8fd3cf;        
+  --c3: #d3efec;        /* warm light */
+  --c3-soft: #e6f5f3;
+  --ink: #101c1e;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #ff9b9b;
+  --warn: #fbbf24;
+
+  --grad: #f5c518;
+  --grad-warm: #f5c518;
+  --grad-text: linear-gradient(#f9dc70, #f9dc70);
+  --shadow: 0 8px 24px -16px rgba(0, 0, 0, 0.6);
+  --glow: none;
+  --lift: 0 12px 28px -18px rgba(0, 0, 0, 0.7);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r: 8px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}
