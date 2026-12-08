@@ -13,7 +13,7 @@ import '@/styles/mi.css';
 import '@/styles/lu.css';
 
 const lato = Lato({ subsets: ['latin'], variable: '--font-body-face', display: 'swap', weight: ['400', '700'] });
-const redHat = Red_Hat_Display({ subsets: ['latin'], variable: '--font-head', display: 'swap', weight: ['500', '600', '700'] });
+const redHat = Red_Hat_Display({ subsets: ['latin'], variable: '--font-head', display: 'swap' });
 
 export const metadata = {
   metadataBase: new URL(site.url),
